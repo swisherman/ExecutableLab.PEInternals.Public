@@ -1,0 +1,30 @@
+Microsoft (R) COFF/PE Dumper Version 14.52.37029.0
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+
+Dump of file ..\captures\msvc-x86.exe
+
+File Type: EXECUTABLE IMAGE
+
+  00401000: 8B 44 24 04        mov         eax,dword ptr [esp+4]
+  00401004: 03 44 24 08        add         eax,dword ptr [esp+8]
+  00401008: C3                 ret
+  00401009: 56                 push        esi
+  0040100A: 6A 16              push        16h
+  0040100C: 6A 14              push        14h
+  0040100E: E8 ED FF FF FF     call        00401000
+  00401013: 59                 pop         ecx
+  00401014: 59                 pop         ecx
+  00401015: 8B F0              mov         esi,eax
+  00401017: E8 04 00 00 00     call        00401020
+  0040101C: 03 C6              add         eax,esi
+  0040101E: 5E                 pop         esi
+  0040101F: C3                 ret
+  00401020: 6A 04              push        4
+  00401022: 58                 pop         eax
+  00401023: C3                 ret
+
+  Summary
+
+        1000 .rdata
+        1000 .text

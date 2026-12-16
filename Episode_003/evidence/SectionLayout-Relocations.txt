@@ -1,0 +1,17 @@
+
+Dump of file SectionLayout.exe
+
+File Type: EXECUTABLE IMAGE
+
+BASE RELOCATIONS #5
+    3000 RVA,        C SizeOfBlock
+       8  DIR64      0000000140002000
+       0  ABS
+
+  Summary
+
+        3000 .data
+        1000 .pdata
+        1000 .rdata
+        1000 .reloc
+        1000 .text

@@ -1,0 +1,26 @@
+﻿[
+    {
+        "Sample":  "Clang x86",
+        "Expected":  46,
+        "Actual":  46,
+        "Result":  "PASS"
+    },
+    {
+        "Sample":  "Clang x64",
+        "Expected":  50,
+        "Actual":  50,
+        "Result":  "PASS"
+    },
+    {
+        "Sample":  "MSVC x86",
+        "Expected":  46,
+        "Actual":  46,
+        "Result":  "PASS"
+    },
+    {
+        "Sample":  "MSVC x64",
+        "Expected":  50,
+        "Actual":  50,
+        "Result":  "PASS"
+    }
+]

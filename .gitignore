@@ -1,0 +1,32 @@
+﻿# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# Intermediate compilation files
+*.obj
+*.pdb
+*.ilk
+*.ipch
+*.tlog
+
+# Build directories
+**/Debug/
+**/Release/
+**/bin/
+**/obj/
+
+# Video production output
+*.mp4
+*.mov
+*.wav
+*.mp3
+
+# Temporary files
+*.tmp
+__pycache__/
+
+# Generated PE Inspector executables
+/Episode_001/PEInspector/**/*.exe

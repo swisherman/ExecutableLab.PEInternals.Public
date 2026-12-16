@@ -1,0 +1,5 @@
+"Compiler","Architecture","Format","FileSize","DOSSignature","PEOffset","PESignature","Machine","Magic","NumberOfSections","OptionalHeaderSize","OptionalHeaderOffset","SectionTableOffset","ImageBase","BaseOfData","EntryPointRVA","SectionAlignment","FileAlignment","SizeOfImage","SizeOfHeaders","Sections"
+"Clang","x86","PE32","3072","MZ","0x78","50 45 00 00","0x014C","0x010B","4","224","0x90","0x170","0x400000","0x0","0x1000","4096","512","20480","1024",".text, .rdata, .data, .reloc"
+"Clang","x64","PE32+","3072","MZ","0x78","50 45 00 00","0x8664","0x020B","4","240","0x90","0x180","0x140000000","Not present","0x1000","4096","512","20480","1024",".text, .rdata, .data, .reloc"
+"MSVC","x86","PE32","3072","MZ","0xB0","50 45 00 00","0x014C","0x010B","4","224","0xC8","0x1A8","0x400000","0x2000","0x1000","4096","512","20480","1024",".text, .rdata, .data, .reloc"
+"MSVC","x64","PE32+","3072","MZ","0xB0","50 45 00 00","0x8664","0x020B","4","240","0xC8","0x1B8","0x140000000","Not present","0x1000","4096","512","20480","1024",".text, .rdata, .data, .reloc"

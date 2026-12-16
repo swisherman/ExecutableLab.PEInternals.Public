@@ -1,0 +1,60 @@
+GCC C++17 -Wall -Wextra -Werror; Linux host; 9 cases passed.
+PASS Clang x86
+FileSize: 3072
+DOSSignature: MZ
+PEOffset: 0x78
+PESignature: 50 45 00 00
+Machine: 0x014C
+Architecture: x86
+Magic: 0x010B
+Format: PE32
+NumberOfSections: 4
+OptionalHeaderSize: 224
+OptionalHeaderOffset: 0x90
+SectionTableOffset: 0x170
+ImageBase: 0x400000
+BaseOfData: 0x0
+EntryPointRVA: 0x1000
+SectionAlignment: 4096
+FileAlignment: 512
+SizeOfImage: 20480
+SizeOfHeaders: 1024
+Sections: .text, .rdata, .data, .reloc
+  .text RVA=0x1000 VirtualSize=0x10 RawOffset=0x400 RawSize=0x200 Characteristics=0x60000020
+  .rdata RVA=0x2000 VirtualSize=0xE RawOffset=0x600 RawSize=0x200 Characteristics=0x40000040
+  .data RVA=0x3000 VirtualSize=0x8 RawOffset=0x800 RawSize=0x200 Characteristics=0xC0000040
+  .reloc RVA=0x4000 VirtualSize=0x18 RawOffset=0xA00 RawSize=0x200 Characteristics=0x42000040
+
+PASS Clang x64
+FileSize: 3072
+DOSSignature: MZ
+PEOffset: 0x78
+PESignature: 50 45 00 00
+Machine: 0x8664
+Architecture: x64
+Magic: 0x020B
+Format: PE32+
+NumberOfSections: 4
+OptionalHeaderSize: 240
+OptionalHeaderOffset: 0x90
+SectionTableOffset: 0x180
+ImageBase: 0x140000000
+BaseOfData: Not present
+EntryPointRVA: 0x1000
+SectionAlignment: 4096
+FileAlignment: 512
+SizeOfImage: 20480
+SizeOfHeaders: 1024
+Sections: .text, .rdata, .data, .reloc
+  .text RVA=0x1000 VirtualSize=0xD RawOffset=0x400 RawSize=0x200 Characteristics=0x60000020
+  .rdata RVA=0x2000 VirtualSize=0xE RawOffset=0x600 RawSize=0x200 Characteristics=0x40000040
+  .data RVA=0x3000 VirtualSize=0x10 RawOffset=0x800 RawSize=0x200 Characteristics=0xC0000040
+  .reloc RVA=0x4000 VirtualSize=0xC RawOffset=0xA00 RawSize=0x200 Characteristics=0x42000040
+
+PASS bad-mz: Error: Invalid MZ signature
+PASS bad-pe-offset: Error: Truncated structure
+PASS bad-pe-signature: Error: Invalid PE signature
+PASS bad-magic: Error: Unsupported optional header magic
+PASS short-optional-header: Error: Missing optional header
+PASS short: Error: Truncated structure
+PASS truncated-file: Error: Truncated structure

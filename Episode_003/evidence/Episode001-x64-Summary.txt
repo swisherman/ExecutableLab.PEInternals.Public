@@ -1,0 +1,11 @@
+
+Dump of file ExecutableLab.exe
+
+File Type: EXECUTABLE IMAGE
+
+  Summary
+
+        1000 .data
+        1000 .rdata
+        1000 .reloc
+        1000 .text

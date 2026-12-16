@@ -1,0 +1,20 @@
+x86.exe
+  Machine: 0x14c
+  Magic: 0x10b
+  Format: PE32
+  SizeOfOptionalHeader: 224
+  AddressOfEntryPoint: 0x1020
+  BaseOfData: 0x0
+  ImageBase: 0x400000
+  SizeOfStackReserve: 1048576
+  NumberOfRvaAndSizes: 16
+x64.exe
+  Machine: 0x8664
+  Magic: 0x20b
+  Format: PE32+
+  SizeOfOptionalHeader: 240
+  AddressOfEntryPoint: 0x1020
+  BaseOfData: None
+  ImageBase: 0x140000000
+  SizeOfStackReserve: 1048576
+  NumberOfRvaAndSizes: 16
